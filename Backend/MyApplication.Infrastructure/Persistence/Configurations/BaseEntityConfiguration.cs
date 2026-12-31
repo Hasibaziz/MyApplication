@@ -13,5 +13,6 @@ public abstract class BaseEntityConfiguration<TEntity> : IEntityTypeConfiguratio
         builder.Property(entity => entity.Id).ValueGeneratedNever();
         builder.Property(entity => entity.CreatedAtUtc).IsRequired();
         builder.Property(entity => entity.UpdatedAtUtc);
+        builder.Property(entity => entity.RowVersion).IsRowVersion();
     }
 }

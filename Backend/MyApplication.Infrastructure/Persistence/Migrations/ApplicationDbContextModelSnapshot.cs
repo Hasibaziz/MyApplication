@@ -128,6 +128,54 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                     b.ToTable("UserTokens", (string)null);
                 });
 
+            modelBuilder.Entity("MyApplication.Domain.Entities.AuditLog", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<string>("Action")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<DateTimeOffset>("CreatedAtUtc")
+                        .HasColumnType("datetimeoffset");
+
+                    b.Property<string>("Details")
+                        .HasMaxLength(4000)
+                        .HasColumnType("nvarchar(4000)");
+
+                    b.Property<string>("EntityId")
+                        .HasMaxLength(450)
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<string>("EntityName")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("nvarchar(200)");
+
+                    b.Property<byte[]>("RowVersion")
+                        .IsConcurrencyToken()
+                        .IsRequired()
+                        .ValueGeneratedOnAddOrUpdate()
+                        .HasColumnType("rowversion");
+
+                    b.Property<DateTimeOffset?>("UpdatedAtUtc")
+                        .HasColumnType("datetimeoffset");
+
+                    b.Property<string>("UserId")
+                        .HasMaxLength(450)
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CreatedAtUtc");
+
+                    b.HasIndex("EntityName");
+
+                    b.ToTable("AuditLogs", (string)null);
+                });
+
             modelBuilder.Entity("MyApplication.Domain.Entities.Department", b =>
                 {
                     b.Property<Guid>("Id")
@@ -152,6 +200,12 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                     b.Property<Guid?>("ParentDepartmentId")
                         .HasColumnType("uniqueidentifier");
 
+                    b.Property<byte[]>("RowVersion")
+                        .IsConcurrencyToken()
+                        .IsRequired()
+                        .ValueGeneratedOnAddOrUpdate()
+                        .HasColumnType("rowversion");
+
                     b.Property<DateTimeOffset?>("UpdatedAtUtc")
                         .HasColumnType("datetimeoffset");
 
@@ -165,7 +219,7 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                     b.ToTable("Departments", (string)null);
                 });
 
-            modelBuilder.Entity("MyApplication.Domain.Entities.ModuleDefinition", b =>
+            modelBuilder.Entity("MyApplication.Domain.Entities.Module", b =>
                 {
                     b.Property<Guid>("Id")
                         .HasColumnType("uniqueidentifier");
@@ -178,10 +232,6 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                     b.Property<DateTimeOffset>("CreatedAtUtc")
                         .HasColumnType("datetimeoffset");
 
-                    b.Property<string>("Description")
-                        .HasMaxLength(500)
-                        .HasColumnType("nvarchar(500)");
-
                     b.Property<bool>("IsActive")
                         .HasColumnType("bit");
 
@@ -189,6 +239,15 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                         .IsRequired()
                         .HasMaxLength(100)
                         .HasColumnType("nvarchar(100)");
+
+                    b.Property<byte[]>("RowVersion")
+                        .IsConcurrencyToken()
+                        .IsRequired()
+                        .ValueGeneratedOnAddOrUpdate()
+                        .HasColumnType("rowversion");
+
+                    b.Property<int>("SortOrder")
+                        .HasColumnType("int");
 
                     b.Property<DateTimeOffset?>("UpdatedAtUtc")
                         .HasColumnType("datetimeoffset");
@@ -201,17 +260,13 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                     b.ToTable("Modules", (string)null);
                 });
 
-            modelBuilder.Entity("MyApplication.Domain.Entities.PageDefinition", b =>
+            modelBuilder.Entity("MyApplication.Domain.Entities.Page", b =>
                 {
                     b.Property<Guid>("Id")
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<DateTimeOffset>("CreatedAtUtc")
                         .HasColumnType("datetimeoffset");
-
-                    b.Property<string>("Description")
-                        .HasMaxLength(500)
-                        .HasColumnType("nvarchar(500)");
 
                     b.Property<bool>("IsActive")
                         .HasColumnType("bit");
@@ -224,46 +279,67 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                         .HasMaxLength(100)
                         .HasColumnType("nvarchar(100)");
 
-                    b.Property<string>("Route")
+                    b.Property<string>("PageCode")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<Guid?>("ParentPageId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<string>("RoutePath")
                         .IsRequired()
                         .HasMaxLength(300)
                         .HasColumnType("nvarchar(300)");
+
+                    b.Property<byte[]>("RowVersion")
+                        .IsConcurrencyToken()
+                        .IsRequired()
+                        .ValueGeneratedOnAddOrUpdate()
+                        .HasColumnType("rowversion");
+
+                    b.Property<int>("SortOrder")
+                        .HasColumnType("int");
 
                     b.Property<DateTimeOffset?>("UpdatedAtUtc")
                         .HasColumnType("datetimeoffset");
 
                     b.HasKey("Id");
 
-                    b.HasIndex("ModuleId", "Route")
+                    b.HasIndex("ModuleId");
+
+                    b.HasIndex("PageCode")
+                        .IsUnique();
+
+                    b.HasIndex("ParentPageId");
+
+                    b.HasIndex("RoutePath")
                         .IsUnique();
 
                     b.ToTable("Pages", (string)null);
                 });
 
-            modelBuilder.Entity("MyApplication.Domain.Entities.Permission", b =>
+            modelBuilder.Entity("MyApplication.Domain.Entities.PermissionAction", b =>
                 {
                     b.Property<Guid>("Id")
                         .HasColumnType("uniqueidentifier");
 
-                    b.Property<string>("Code")
-                        .IsRequired()
-                        .HasMaxLength(100)
-                        .HasColumnType("nvarchar(100)");
+                    b.Property<int>("Code")
+                        .HasColumnType("int");
 
                     b.Property<DateTimeOffset>("CreatedAtUtc")
                         .HasColumnType("datetimeoffset");
 
-                    b.Property<string>("Description")
-                        .HasMaxLength(500)
-                        .HasColumnType("nvarchar(500)");
-
                     b.Property<string>("Name")
                         .IsRequired()
-                        .HasMaxLength(100)
-                        .HasColumnType("nvarchar(100)");
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
 
-                    b.Property<Guid>("PageId")
-                        .HasColumnType("uniqueidentifier");
+                    b.Property<byte[]>("RowVersion")
+                        .IsConcurrencyToken()
+                        .IsRequired()
+                        .ValueGeneratedOnAddOrUpdate()
+                        .HasColumnType("rowversion");
 
                     b.Property<DateTimeOffset?>("UpdatedAtUtc")
                         .HasColumnType("datetimeoffset");
@@ -273,12 +349,10 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                     b.HasIndex("Code")
                         .IsUnique();
 
-                    b.HasIndex("PageId");
-
-                    b.ToTable("Permissions", (string)null);
+                    b.ToTable("PermissionActions", (string)null);
                 });
 
-            modelBuilder.Entity("MyApplication.Domain.Entities.RolePermission", b =>
+            modelBuilder.Entity("MyApplication.Domain.Entities.RefreshToken", b =>
                 {
                     b.Property<Guid>("Id")
                         .HasColumnType("uniqueidentifier");
@@ -286,28 +360,81 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                     b.Property<DateTimeOffset>("CreatedAtUtc")
                         .HasColumnType("datetimeoffset");
 
-                    b.Property<Guid>("PermissionId")
+                    b.Property<DateTimeOffset>("ExpiresAtUtc")
+                        .HasColumnType("datetimeoffset");
+
+                    b.Property<string>("ReplacedByTokenHash")
+                        .HasMaxLength(64)
+                        .HasColumnType("nvarchar(64)");
+
+                    b.Property<DateTimeOffset?>("RevokedAtUtc")
+                        .HasColumnType("datetimeoffset");
+
+                    b.Property<byte[]>("RowVersion")
+                        .IsConcurrencyToken()
+                        .IsRequired()
+                        .ValueGeneratedOnAddOrUpdate()
+                        .HasColumnType("rowversion");
+
+                    b.Property<string>("TokenHash")
+                        .IsRequired()
+                        .HasMaxLength(64)
+                        .HasColumnType("nvarchar(64)");
+
+                    b.Property<DateTimeOffset?>("UpdatedAtUtc")
+                        .HasColumnType("datetimeoffset");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasMaxLength(450)
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ExpiresAtUtc");
+
+                    b.HasIndex("TokenHash")
+                        .IsUnique();
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("RefreshTokens", (string)null);
+                });
+
+            modelBuilder.Entity("MyApplication.Domain.Entities.RoleDataAccess", b =>
+                {
+                    b.Property<Guid>("Id")
                         .HasColumnType("uniqueidentifier");
+
+                    b.Property<DateTimeOffset>("CreatedAtUtc")
+                        .HasColumnType("datetimeoffset");
+
+                    b.Property<int>("Mode")
+                        .HasColumnType("int");
 
                     b.Property<string>("RoleId")
                         .IsRequired()
                         .HasMaxLength(450)
                         .HasColumnType("nvarchar(450)");
 
+                    b.Property<byte[]>("RowVersion")
+                        .IsConcurrencyToken()
+                        .IsRequired()
+                        .ValueGeneratedOnAddOrUpdate()
+                        .HasColumnType("rowversion");
+
                     b.Property<DateTimeOffset?>("UpdatedAtUtc")
                         .HasColumnType("datetimeoffset");
 
                     b.HasKey("Id");
 
-                    b.HasIndex("PermissionId");
-
-                    b.HasIndex("RoleId", "PermissionId")
+                    b.HasIndex("RoleId")
                         .IsUnique();
 
-                    b.ToTable("RolePermissions", (string)null);
+                    b.ToTable("RoleDataAccess", (string)null);
                 });
 
-            modelBuilder.Entity("MyApplication.Domain.Entities.UserDepartmentPermission", b =>
+            modelBuilder.Entity("MyApplication.Domain.Entities.RoleDepartmentAccess", b =>
                 {
                     b.Property<Guid>("Id")
                         .HasColumnType("uniqueidentifier");
@@ -318,8 +445,89 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                     b.Property<Guid>("DepartmentId")
                         .HasColumnType("uniqueidentifier");
 
-                    b.Property<bool>("IncludeDescendants")
-                        .HasColumnType("bit");
+                    b.Property<string>("RoleId")
+                        .IsRequired()
+                        .HasMaxLength(450)
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<byte[]>("RowVersion")
+                        .IsConcurrencyToken()
+                        .IsRequired()
+                        .ValueGeneratedOnAddOrUpdate()
+                        .HasColumnType("rowversion");
+
+                    b.Property<DateTimeOffset?>("UpdatedAtUtc")
+                        .HasColumnType("datetimeoffset");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("DepartmentId");
+
+                    b.HasIndex("RoleId", "DepartmentId")
+                        .IsUnique();
+
+                    b.ToTable("RoleDepartmentAccess", (string)null);
+                });
+
+            modelBuilder.Entity("MyApplication.Domain.Entities.RolePagePermission", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<DateTimeOffset>("CreatedAtUtc")
+                        .HasColumnType("datetimeoffset");
+
+                    b.Property<Guid>("PageId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<Guid>("PermissionActionId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<string>("RoleId")
+                        .IsRequired()
+                        .HasMaxLength(450)
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<byte[]>("RowVersion")
+                        .IsConcurrencyToken()
+                        .IsRequired()
+                        .ValueGeneratedOnAddOrUpdate()
+                        .HasColumnType("rowversion");
+
+                    b.Property<DateTimeOffset?>("UpdatedAtUtc")
+                        .HasColumnType("datetimeoffset");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("PageId");
+
+                    b.HasIndex("PermissionActionId");
+
+                    b.HasIndex("RoleId", "PageId", "PermissionActionId")
+                        .IsUnique();
+
+                    b.ToTable("RolePagePermissions", (string)null);
+                });
+
+            modelBuilder.Entity("MyApplication.Domain.Entities.UserDepartmentAccessOverride", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<DateTimeOffset>("CreatedAtUtc")
+                        .HasColumnType("datetimeoffset");
+
+                    b.Property<Guid?>("DepartmentId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<int>("Mode")
+                        .HasColumnType("int");
+
+                    b.Property<byte[]>("RowVersion")
+                        .IsConcurrencyToken()
+                        .IsRequired()
+                        .ValueGeneratedOnAddOrUpdate()
+                        .HasColumnType("rowversion");
 
                     b.Property<DateTimeOffset?>("UpdatedAtUtc")
                         .HasColumnType("datetimeoffset");
@@ -334,12 +542,13 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                     b.HasIndex("DepartmentId");
 
                     b.HasIndex("UserId", "DepartmentId")
-                        .IsUnique();
+                        .IsUnique()
+                        .HasFilter("[DepartmentId] IS NOT NULL");
 
-                    b.ToTable("UserDepartmentPermissions", (string)null);
+                    b.ToTable("UserDepartmentAccessOverrides", (string)null);
                 });
 
-            modelBuilder.Entity("MyApplication.Domain.Entities.UserPermission", b =>
+            modelBuilder.Entity("MyApplication.Domain.Entities.UserPagePermissionOverride", b =>
                 {
                     b.Property<Guid>("Id")
                         .HasColumnType("uniqueidentifier");
@@ -347,11 +556,20 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                     b.Property<DateTimeOffset>("CreatedAtUtc")
                         .HasColumnType("datetimeoffset");
 
-                    b.Property<bool>("IsGranted")
-                        .HasColumnType("bit");
+                    b.Property<int>("Effect")
+                        .HasColumnType("int");
 
-                    b.Property<Guid>("PermissionId")
+                    b.Property<Guid>("PageId")
                         .HasColumnType("uniqueidentifier");
+
+                    b.Property<Guid>("PermissionActionId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<byte[]>("RowVersion")
+                        .IsConcurrencyToken()
+                        .IsRequired()
+                        .ValueGeneratedOnAddOrUpdate()
+                        .HasColumnType("rowversion");
 
                     b.Property<DateTimeOffset?>("UpdatedAtUtc")
                         .HasColumnType("datetimeoffset");
@@ -363,12 +581,14 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
 
                     b.HasKey("Id");
 
-                    b.HasIndex("PermissionId");
+                    b.HasIndex("PageId");
 
-                    b.HasIndex("UserId", "PermissionId")
+                    b.HasIndex("PermissionActionId");
+
+                    b.HasIndex("UserId", "PageId", "PermissionActionId")
                         .IsUnique();
 
-                    b.ToTable("UserPermissions", (string)null);
+                    b.ToTable("UserPagePermissionOverrides", (string)null);
                 });
 
             modelBuilder.Entity("MyApplication.Infrastructure.Identity.ApplicationRole", b =>
@@ -544,33 +764,47 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                     b.Navigation("ParentDepartment");
                 });
 
-            modelBuilder.Entity("MyApplication.Domain.Entities.PageDefinition", b =>
+            modelBuilder.Entity("MyApplication.Domain.Entities.Page", b =>
                 {
-                    b.HasOne("MyApplication.Domain.Entities.ModuleDefinition", "Module")
+                    b.HasOne("MyApplication.Domain.Entities.Module", "Module")
                         .WithMany("Pages")
                         .HasForeignKey("ModuleId")
                         .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
+                    b.HasOne("MyApplication.Domain.Entities.Page", "ParentPage")
+                        .WithMany("ChildPages")
+                        .HasForeignKey("ParentPageId")
+                        .OnDelete(DeleteBehavior.Restrict);
+
                     b.Navigation("Module");
+
+                    b.Navigation("ParentPage");
                 });
 
-            modelBuilder.Entity("MyApplication.Domain.Entities.Permission", b =>
+            modelBuilder.Entity("MyApplication.Domain.Entities.RefreshToken", b =>
                 {
-                    b.HasOne("MyApplication.Domain.Entities.PageDefinition", "Page")
-                        .WithMany("Permissions")
-                        .HasForeignKey("PageId")
-                        .OnDelete(DeleteBehavior.Restrict)
+                    b.HasOne("MyApplication.Infrastructure.Identity.ApplicationUser", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
-
-                    b.Navigation("Page");
                 });
 
-            modelBuilder.Entity("MyApplication.Domain.Entities.RolePermission", b =>
+            modelBuilder.Entity("MyApplication.Domain.Entities.RoleDataAccess", b =>
                 {
-                    b.HasOne("MyApplication.Domain.Entities.Permission", "Permission")
-                        .WithMany("RolePermissions")
-                        .HasForeignKey("PermissionId")
+                    b.HasOne("MyApplication.Infrastructure.Identity.ApplicationRole", null)
+                        .WithMany()
+                        .HasForeignKey("RoleId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("MyApplication.Domain.Entities.RoleDepartmentAccess", b =>
+                {
+                    b.HasOne("MyApplication.Domain.Entities.Department", "Department")
+                        .WithMany()
+                        .HasForeignKey("DepartmentId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
@@ -580,16 +814,40 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.Navigation("Permission");
+                    b.Navigation("Department");
                 });
 
-            modelBuilder.Entity("MyApplication.Domain.Entities.UserDepartmentPermission", b =>
+            modelBuilder.Entity("MyApplication.Domain.Entities.RolePagePermission", b =>
+                {
+                    b.HasOne("MyApplication.Domain.Entities.Page", "Page")
+                        .WithMany()
+                        .HasForeignKey("PageId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("MyApplication.Domain.Entities.PermissionAction", "PermissionAction")
+                        .WithMany()
+                        .HasForeignKey("PermissionActionId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("MyApplication.Infrastructure.Identity.ApplicationRole", null)
+                        .WithMany()
+                        .HasForeignKey("RoleId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Page");
+
+                    b.Navigation("PermissionAction");
+                });
+
+            modelBuilder.Entity("MyApplication.Domain.Entities.UserDepartmentAccessOverride", b =>
                 {
                     b.HasOne("MyApplication.Domain.Entities.Department", "Department")
                         .WithMany()
                         .HasForeignKey("DepartmentId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .OnDelete(DeleteBehavior.Cascade);
 
                     b.HasOne("MyApplication.Infrastructure.Identity.ApplicationUser", null)
                         .WithMany()
@@ -600,11 +858,17 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                     b.Navigation("Department");
                 });
 
-            modelBuilder.Entity("MyApplication.Domain.Entities.UserPermission", b =>
+            modelBuilder.Entity("MyApplication.Domain.Entities.UserPagePermissionOverride", b =>
                 {
-                    b.HasOne("MyApplication.Domain.Entities.Permission", "Permission")
+                    b.HasOne("MyApplication.Domain.Entities.Page", "Page")
                         .WithMany()
-                        .HasForeignKey("PermissionId")
+                        .HasForeignKey("PageId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("MyApplication.Domain.Entities.PermissionAction", "PermissionAction")
+                        .WithMany()
+                        .HasForeignKey("PermissionActionId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
@@ -614,7 +878,9 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.Navigation("Permission");
+                    b.Navigation("Page");
+
+                    b.Navigation("PermissionAction");
                 });
 
             modelBuilder.Entity("MyApplication.Infrastructure.Identity.ApplicationUser", b =>
@@ -630,19 +896,14 @@ namespace MyApplication.Infrastructure.Persistence.Migrations
                     b.Navigation("ChildDepartments");
                 });
 
-            modelBuilder.Entity("MyApplication.Domain.Entities.ModuleDefinition", b =>
+            modelBuilder.Entity("MyApplication.Domain.Entities.Module", b =>
                 {
                     b.Navigation("Pages");
                 });
 
-            modelBuilder.Entity("MyApplication.Domain.Entities.PageDefinition", b =>
+            modelBuilder.Entity("MyApplication.Domain.Entities.Page", b =>
                 {
-                    b.Navigation("Permissions");
-                });
-
-            modelBuilder.Entity("MyApplication.Domain.Entities.Permission", b =>
-                {
-                    b.Navigation("RolePermissions");
+                    b.Navigation("ChildPages");
                 });
 #pragma warning restore 612, 618
         }

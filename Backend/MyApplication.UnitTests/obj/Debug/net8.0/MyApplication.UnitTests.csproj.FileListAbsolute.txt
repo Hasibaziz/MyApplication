@@ -228,3 +228,4 @@ F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.UnitTests\obj\De
 F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.UnitTests\obj\Debug\net8.0\MyApplication.UnitTests.pdb
 F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.UnitTests\obj\Debug\net8.0\MyApplication.UnitTests.genruntimeconfig.cache
 F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.UnitTests\obj\Debug\net8.0\ref\MyApplication.UnitTests.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.UnitTests\obj\Debug\net8.0\MyApplication.UnitTests.sourcelink.json

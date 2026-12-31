@@ -28,3 +28,4 @@ F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Application\obj\
 F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Application\obj\Debug\net8.0\refint\MyApplication.Application.dll
 F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Application\obj\Debug\net8.0\MyApplication.Application.pdb
 F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Application\obj\Debug\net8.0\ref\MyApplication.Application.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Application\obj\Debug\net8.0\MyApplication.Application.sourcelink.json

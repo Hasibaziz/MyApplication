@@ -36,3 +36,4 @@ F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\o
 F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.pdb
 F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.genruntimeconfig.cache
 F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\ref\MyApplication.Infrastructure.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.sourcelink.json

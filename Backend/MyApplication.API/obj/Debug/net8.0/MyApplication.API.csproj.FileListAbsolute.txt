@@ -315,3 +315,4 @@ F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\ne
 F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.pdb
 F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.genruntimeconfig.cache
 F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\ref\MyApplication.API.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.sourcelink.json

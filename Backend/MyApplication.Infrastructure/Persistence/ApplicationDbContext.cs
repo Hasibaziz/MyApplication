@@ -14,13 +14,17 @@ public sealed class ApplicationDbContext : IdentityDbContext<ApplicationUser, Ap
     {
     }
 
-    public DbSet<ModuleDefinition> Modules => Set<ModuleDefinition>();
-    public DbSet<PageDefinition> Pages => Set<PageDefinition>();
-    public DbSet<Permission> Permissions => Set<Permission>();
-    public DbSet<RolePermission> RolePermissions => Set<RolePermission>();
-    public DbSet<UserPermission> UserPermissions => Set<UserPermission>();
+    public DbSet<Module> Modules => Set<Module>();
+    public DbSet<Page> Pages => Set<Page>();
+    public DbSet<PermissionAction> PermissionActions => Set<PermissionAction>();
+    public DbSet<RolePagePermission> RolePagePermissions => Set<RolePagePermission>();
+    public DbSet<UserPagePermissionOverride> UserPagePermissionOverrides => Set<UserPagePermissionOverride>();
     public DbSet<Department> Departments => Set<Department>();
-    public DbSet<UserDepartmentPermission> UserDepartmentPermissions => Set<UserDepartmentPermission>();
+    public DbSet<RoleDataAccess> RoleDataAccesses => Set<RoleDataAccess>();
+    public DbSet<RoleDepartmentAccess> RoleDepartmentAccesses => Set<RoleDepartmentAccess>();
+    public DbSet<UserDepartmentAccessOverride> UserDepartmentAccessOverrides => Set<UserDepartmentAccessOverride>();
+    public DbSet<RefreshToken> RefreshTokens => Set<RefreshToken>();
+    public DbSet<AuditLog> AuditLogs => Set<AuditLog>();
 
     protected override void OnModelCreating(ModelBuilder builder)
     {
