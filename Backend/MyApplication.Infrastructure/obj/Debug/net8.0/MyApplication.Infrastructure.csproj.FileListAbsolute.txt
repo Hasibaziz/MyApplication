@@ -1,0 +1,38 @@
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.csproj.AssemblyReference.cache
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.AssemblyInfoInputs.cache
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.AssemblyInfo.cs
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.csproj.CoreCompileInputs.cache
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Infrastructure.deps.json
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Infrastructure.runtimeconfig.json
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Infrastructure.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Infrastructure.pdb
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Application.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Domain.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Application.pdb
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Domain.pdb
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplic.9008B6F6.Up2Date
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\refint\MyApplication.Infrastructure.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.pdb
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.genruntimeconfig.cache
+F:\MyProjects\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\ref\MyApplication.Infrastructure.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Infrastructure.deps.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Infrastructure.runtimeconfig.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Infrastructure.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Infrastructure.pdb
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Application.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Domain.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Application.pdb
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\bin\Debug\net8.0\MyApplication.Domain.pdb
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.csproj.AssemblyReference.cache
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.AssemblyInfoInputs.cache
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.AssemblyInfo.cs
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.csproj.CoreCompileInputs.cache
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplic.9008B6F6.Up2Date
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\refint\MyApplication.Infrastructure.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.pdb
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\MyApplication.Infrastructure.genruntimeconfig.cache
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Infrastructure\obj\Debug\net8.0\ref\MyApplication.Infrastructure.dll

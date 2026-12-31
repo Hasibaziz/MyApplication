@@ -1,0 +1,317 @@
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\appsettings.Development.json
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\appsettings.json
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.API.staticwebassets.endpoints.json
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.API.exe
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.API.deps.json
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.API.runtimeconfig.json
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.API.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.API.pdb
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\HealthChecks.UI.Client.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\HealthChecks.UI.Core.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Azure.Core.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Azure.Identity.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Humanizer.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.CodeDom.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Composition.Convention.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Memory.Data.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.Application.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.Domain.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.Infrastructure.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.Application.pdb
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.Infrastructure.pdb
+F:\MyProjects\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.Domain.pdb
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.csproj.AssemblyReference.cache
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.GeneratedMSBuildEditorConfig.editorconfig
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.AssemblyInfoInputs.cache
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.AssemblyInfo.cs
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.csproj.CoreCompileInputs.cache
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.MvcApplicationPartsAssemblyInfo.cs
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.MvcApplicationPartsAssemblyInfo.cache
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\scopedcss\bundle\MyApplication.API.styles.css
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\staticwebassets.build.json
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\staticwebassets.development.json
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\swae.build.ex.cache
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplic.A15F9F72.Up2Date
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\refint\MyApplication.API.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.pdb
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.genruntimeconfig.cache
+F:\MyProjects\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\ref\MyApplication.API.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\appsettings.Development.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.API.staticwebassets.endpoints.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\appsettings.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.API.exe
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.API.deps.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.API.runtimeconfig.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.API.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.API.pdb
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\HealthChecks.UI.Client.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\HealthChecks.UI.Core.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Azure.Core.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Azure.Identity.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Humanizer.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.CodeDom.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Composition.Convention.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Memory.Data.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.Application.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.Domain.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.Infrastructure.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.Application.pdb
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.Infrastructure.pdb
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\bin\Debug\net8.0\MyApplication.Domain.pdb
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.csproj.AssemblyReference.cache
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.GeneratedMSBuildEditorConfig.editorconfig
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.AssemblyInfoInputs.cache
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.AssemblyInfo.cs
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.csproj.CoreCompileInputs.cache
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.MvcApplicationPartsAssemblyInfo.cs
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.MvcApplicationPartsAssemblyInfo.cache
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\scopedcss\bundle\MyApplication.API.styles.css
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\staticwebassets.build.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\staticwebassets.development.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\swae.build.ex.cache
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplic.A15F9F72.Up2Date
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\refint\MyApplication.API.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.pdb
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\MyApplication.API.genruntimeconfig.cache
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.API\obj\Debug\net8.0\ref\MyApplication.API.dll

@@ -1,0 +1,22 @@
+F:\MyProjects\MyApplication\Backend\MyApplication.Domain\bin\Debug\net8.0\MyApplication.Domain.deps.json
+F:\MyProjects\MyApplication\Backend\MyApplication.Domain\bin\Debug\net8.0\MyApplication.Domain.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.Domain\bin\Debug\net8.0\MyApplication.Domain.pdb
+F:\MyProjects\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\MyApplication.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\MyProjects\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\MyApplication.Domain.AssemblyInfoInputs.cache
+F:\MyProjects\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\MyApplication.Domain.AssemblyInfo.cs
+F:\MyProjects\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\MyApplication.Domain.csproj.CoreCompileInputs.cache
+F:\MyProjects\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\MyApplication.Domain.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\refint\MyApplication.Domain.dll
+F:\MyProjects\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\MyApplication.Domain.pdb
+F:\MyProjects\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\ref\MyApplication.Domain.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Domain\bin\Debug\net8.0\MyApplication.Domain.deps.json
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Domain\bin\Debug\net8.0\MyApplication.Domain.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Domain\bin\Debug\net8.0\MyApplication.Domain.pdb
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\MyApplication.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\MyApplication.Domain.AssemblyInfoInputs.cache
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\MyApplication.Domain.AssemblyInfo.cs
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\MyApplication.Domain.csproj.CoreCompileInputs.cache
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\MyApplication.Domain.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\refint\MyApplication.Domain.dll
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\MyApplication.Domain.pdb
+F:\Net Softwares\AI Project\MyApplication\Backend\MyApplication.Domain\obj\Debug\net8.0\ref\MyApplication.Domain.dll
